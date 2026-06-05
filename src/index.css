@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background: #000;
+    color: #fff;
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #000;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+}
+
+@layer components {
+  .neon-text-cyan {
+    text-shadow:
+      0 0 7px #00f0ff,
+      0 0 10px #00f0ff,
+      0 0 21px #00f0ff,
+      0 0 42px #00b8d4,
+      0 0 82px #00b8d4;
+  }
+
+  .neon-text-purple {
+    text-shadow:
+      0 0 7px #b400ff,
+      0 0 10px #b400ff,
+      0 0 21px #b400ff,
+      0 0 42px #7b00d4,
+      0 0 82px #7b00d4;
+  }
+
+  .neon-border-cyan {
+    box-shadow:
+      0 0 5px #00f0ff,
+      0 0 10px #00f0ff,
+      0 0 20px #00b8d4,
+      inset 0 0 5px rgba(0, 240, 255, 0.1);
+  }
+
+  .neon-border-purple {
+    box-shadow:
+      0 0 5px #b400ff,
+      0 0 10px #b400ff,
+      0 0 20px #7b00d4,
+      inset 0 0 5px rgba(180, 0, 255, 0.1);
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .glass-light {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
